@@ -3,22 +3,44 @@
 
 PackageIdentifier: HandBrake.HandBrake
 PackageVersion: 1.11.1
-InstallerType: nullsoft
-Scope: machine
-UpgradeBehavior: install
 Dependencies:
   PackageDependencies:
   - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.10
-ProductCode: HandBrake
 ReleaseDate: 2026-03-22
-InstallationMetadata:
-  DefaultInstallLocation: '%ProgramFiles%\HandBrake'
 Installers:
 - Architecture: x64
+  InstallerType: nullsoft
+  Scope: machine
   InstallerUrl: https://github.com/HandBrake/HandBrake/releases/download/1.11.1/HandBrake-1.11.1-x86_64-Win_GUI.exe
   InstallerSha256: 19E3817012DF1FD006ED9F56EC6DB33048BF72A792272DAB34765C33D9C85344
+  UpgradeBehavior: install
+  ProductCode: HandBrake
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\HandBrake'
 - Architecture: arm64
+  InstallerType: nullsoft
+  Scope: machine
   InstallerUrl: https://github.com/HandBrake/HandBrake/releases/download/1.11.1/HandBrake-1.11.1-arm64-Win_GUI.exe
   InstallerSha256: D12A827BA02580ACE710CF053D55E0602D4E8CBC2A490A18505CE378A368AC07
+  UpgradeBehavior: install
+  ProductCode: HandBrake
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles%\HandBrake'
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: HandBrake/HandBrake.exe
+    PortableCommandAlias: handbrake
+  InstallerUrl: https://github.com/HandBrake/HandBrake/releases/download/1.11.1/HandBrake-1.11.1-x86_64-Win_GUI.zip
+  InstallerSha256: 2755446DD27A5276BBF6F32E78AF44DBA0C36A0D801E00BF2F4374FD21E2F5A7
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: HandBrake/HandBrake.exe
+    PortableCommandAlias: handbrake
+  InstallerUrl: https://github.com/HandBrake/HandBrake/releases/download/1.11.1/HandBrake-1.11.1-arm64-Win_GUI.zip
+  InstallerSha256: 7EBFA01C686DB5DF3CE75D92F8D1BDB2F1E65FA3358A7C6133FB8D46230DE7B0
 ManifestType: installer
 ManifestVersion: 1.12.0
