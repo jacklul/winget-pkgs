@@ -1,4 +1,4 @@
-# Created with komac v2.16.0
+# Created with YamlCreate.ps1 v2.7.1 $debug=NVS0.CRLF.5-1-26100-8115.Win32NT
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
 
 PackageIdentifier: DBBrowserForSQLite.DBBrowserForSQLite
@@ -14,14 +14,11 @@ PackageUrl: https://sqlitebrowser.org/dl/
 License: MPL-2.0 and GPL-3.0-or-later
 LicenseUrl: https://github.com/sqlitebrowser/sqlitebrowser/blob/master/LICENSE
 Copyright: Copyright © DB Browser for SQLite Team
-ShortDescription: >
-  A high quality, visual, open source tool to create, design, and edit database files compatible
-  with SQLite.
-Description: >
-  DB Browser for SQLite (DB4S) is a high quality, visual, open source tool designed for people who
-  want to create, search, and edit SQLite or SQLCipher database files. DB4S gives a familiar
-  spreadsheet-like interface on the database in addition to providing a full SQL query facility. It
-  works with Windows, macOS, and most versions of Linux and Unix.
+# CopyrightUrl:
+ShortDescription: |
+  A high quality, visual, open source tool to create, design, and edit database files compatible with SQLite.
+Description: |
+  DB Browser for SQLite (DB4S) is a high quality, visual, open source tool designed for people who want to create, search, and edit SQLite or SQLCipher database files. DB4S gives a familiar spreadsheet-like interface on the database in addition to providing a full SQL query facility. It works with Windows, macOS, and most versions of Linux and Unix.
 Moniker: dbbrowser
 Tags:
 - c-plus-plus

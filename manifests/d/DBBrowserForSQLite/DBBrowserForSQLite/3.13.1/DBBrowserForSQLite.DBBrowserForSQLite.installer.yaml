@@ -1,28 +1,28 @@
-# Created with komac v2.16.0
+# Created with YamlCreate.ps1 v2.7.1 $debug=NVS0.CRLF.5-1-26100-8115.Win32NT
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
 
 PackageIdentifier: DBBrowserForSQLite.DBBrowserForSQLite
 PackageVersion: 3.13.1
-InstallerLocale: en-US
-InstallerType: wix
-Scope: machine
-InstallerSwitches:
-  InstallLocation: INSTALLDIR="<INSTALLPATH>"
-  Custom: SHORTCUT_SQLITE_DESKTOP=1 SHORTCUT_SQLCIPHER_DESKTOP=1 SHORTCUT_SQLITE_PROGRAMMENU=1 SHORTCUT_SQLCIPHER_PROGRAMMENU=1
-InstallModes:
-- interactive
-- silent
-- silentWithProgress
-UpgradeBehavior: install
 FileExtensions:
 - db
 - db3
 - sqlite
 - sqlite3
 Installers:
-- Architecture: x86
+- InstallerLocale: en-US
+  Architecture: x86
+  InstallerType: wix
+  Scope: machine
   InstallerUrl: https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win32.msi
   InstallerSha256: E0B9F86D3DA4D8D800E144295487E43DE306C1BD27F14DCCFE41E904736F25F7
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+    Custom: SHORTCUT_SQLITE_DESKTOP=1 SHORTCUT_SQLCIPHER_DESKTOP=1 SHORTCUT_SQLITE_PROGRAMMENU=1 SHORTCUT_SQLCIPHER_PROGRAMMENU=1
+  InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+  UpgradeBehavior: install
   ProductCode: '{58F132A6-6CB1-45F3-9AC9-6ED957514E94}'
   ReleaseDate: 2024-10-15
   AppsAndFeaturesEntries:
@@ -30,9 +30,20 @@ Installers:
     UpgradeCode: '{124623D9-35D6-4D2E-9474-2ADACC8BABBB}'
   InstallationMetadata:
     DefaultInstallLocation: '%ProgramFiles(x86)%\DB Browser for SQLite'
-- Architecture: x64
+- InstallerLocale: en-US
+  Architecture: x64
+  InstallerType: wix
+  Scope: machine
   InstallerUrl: https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win64.msi
   InstallerSha256: D023D54B3A5DB10C7E896089BB3DBE6E7F4BC4EAA9BBECB34CA414BE5970F688
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+    Custom: SHORTCUT_SQLITE_DESKTOP=1 SHORTCUT_SQLCIPHER_DESKTOP=1 SHORTCUT_SQLITE_PROGRAMMENU=1 SHORTCUT_SQLCIPHER_PROGRAMMENU=1
+  InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+  UpgradeBehavior: install
   ProductCode: '{541AE182-7C1D-426C-8155-4867303B75A4}'
   ReleaseDate: 2024-10-15
   AppsAndFeaturesEntries:
@@ -40,9 +51,20 @@ Installers:
     UpgradeCode: '{124623D9-35D6-4D2E-9474-2ADACC8BABBB}'
   InstallationMetadata:
     DefaultInstallLocation: '%ProgramFiles%\DB Browser for SQLite'
-- Architecture: arm64
+- InstallerLocale: en-US
+  Architecture: arm64
+  InstallerType: wix
+  Scope: machine
   InstallerUrl: https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-arm64.msi
   InstallerSha256: 89BF0ADAFAD492F44D850D76C188204F0639F185B50482A3CBD59AFE509B1D84
+  InstallerSwitches:
+    InstallLocation: INSTALLDIR="<INSTALLPATH>"
+    Custom: SHORTCUT_SQLITE_DESKTOP=1 SHORTCUT_SQLCIPHER_DESKTOP=1 SHORTCUT_SQLITE_PROGRAMMENU=1 SHORTCUT_SQLCIPHER_PROGRAMMENU=1
+  InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+  UpgradeBehavior: install
   ProductCode: '{F0CB5153-3208-444F-9A77-3DF8DDDC9037}'
   ReleaseDate: 2026-04-03
   AppsAndFeaturesEntries:
@@ -50,5 +72,38 @@ Installers:
     UpgradeCode: '{124623D9-35D6-4D2E-9474-2ADACC8BABBB}'
   InstallationMetadata:
     DefaultInstallLocation: '%ProgramFiles%\DB Browser for SQLite'
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: DB Browser for SQLite.exe
+    PortableCommandAlias: sqlitebrowser
+  - RelativeFilePath: DB Browser for SQLCipher.exe
+    PortableCommandAlias: sqlcipherbrowser
+  InstallerUrl: https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win32.zip
+  InstallerSha256: 917AD2FA8D36E3BFA3FC85B11A34A8C18D189FBC2289F5A0D3BF41DE8A288EDC
+  ReleaseDate: 2024-10-15
+- Architecture: x64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: DB Browser for SQLite.exe
+    PortableCommandAlias: sqlitebrowser
+  - RelativeFilePath: DB Browser for SQLCipher.exe
+    PortableCommandAlias: sqlcipherbrowser
+  InstallerUrl: https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win64.zip
+  InstallerSha256: 22375E275EC42D96DE1D3B8E9EA4ED86D2A3505C4D0FFCBD1AF67AA4003E5E4D
+  ReleaseDate: 2024-10-15
+- Architecture: arm64
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: DB Browser for SQLite.exe
+    PortableCommandAlias: sqlitebrowser
+  - RelativeFilePath: DB Browser for SQLCipher.exe
+    PortableCommandAlias: sqlcipherbrowser
+  InstallerUrl: https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-arm64.zip
+  InstallerSha256: F758BC14F49589B37250039C07D52AC93E8452948ADBFE853F28D55A22A0AD35
+  ReleaseDate: 2026-04-03
 ManifestType: installer
 ManifestVersion: 1.12.0
