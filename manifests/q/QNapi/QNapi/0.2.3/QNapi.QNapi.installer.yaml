@@ -3,20 +3,27 @@
 
 PackageIdentifier: QNapi.QNapi
 PackageVersion: 0.2.3
-InstallerLocale: pl-PL
-InstallerType: nullsoft
-Scope: machine
-UpgradeBehavior: install
-ProductCode: QNapi
 ReleaseDate: 2021-12-07
-AppsAndFeaturesEntries:
-- ProductCode: QNapi
-InstallationMetadata:
-  DefaultInstallLocation: '%ProgramFiles(x86)%\QNapi'
 Installers:
 - Architecture: x86
+  InstallerLocale: pl-PL
+  InstallerType: nullsoft
+  Scope: machine
   InstallerUrl: https://github.com/QNapi/qnapi/releases/download/0.2.3/QNapi-0.2.3-setup.exe
   InstallerSha256: 3E5A0CDEE29B9F103F95FDC79E711E6986C4EE990F9DBE5C68E661A57C2E530E
+  UpgradeBehavior: install
+  ProductCode: QNapi
+  AppsAndFeaturesEntries:
+  - ProductCode: QNapi
+  InstallationMetadata:
+    DefaultInstallLocation: '%ProgramFiles(x86)%\QNapi'
+- Architecture: x86
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: QNapi/qnapi.exe
+    PortableCommandAlias: qnapi
+  InstallerUrl: https://github.com/QNapi/qnapi/releases/download/0.2.3/QNapi-0.2.3-portable.zip
+  InstallerSha256: 03CF7BF82565DE8B31745B1862F751EC9EE789F8E50AF41D361EE9246F99F827
 ManifestType: installer
 ManifestVersion: 1.9.0
-
